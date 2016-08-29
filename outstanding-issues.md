@@ -3,10 +3,10 @@
  * ~~perhaps mark these items dirty?~~
 * ~~we're letting you move wherever you want, or we are crashing. needs testing.~~
 * ~~events do not alter stats in a lasting way.~~
-* letters aren't implemented
+* ~~letters aren't implemented~~
 * ~~floating point~~
-* you can't lose
+* ~~you can't lose~~
 * upgrades page isn't implemented
 * Make likelihood of events dependent on treachery and path length.
 * Restore player's city from disk
-* Package delivery text is stupid
+* ~~Package delivery text is stupid~~
