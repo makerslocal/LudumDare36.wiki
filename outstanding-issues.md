@@ -11,3 +11,4 @@
 * ~~Restore player's city from disk~~
 * ~~Package delivery text is stupid~~
 * show how many packages are at a city
+* show how much money you have in the store
