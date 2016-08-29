@@ -6,7 +6,7 @@
 * ~~letters aren't implemented~~
 * ~~floating point~~
 * ~~you can't lose~~
-* upgrades page isn't implemented
+* ~~upgrades page isn't implemented~~
 * ~~Make likelihood of events dependent on treachery and path length.~~
 * ~~Restore player's city from disk~~
 * ~~Package delivery text is stupid~~
