@@ -4,6 +4,6 @@
 * ~~we're letting you move wherever you want, or we are crashing. needs testing.~~
 * ~~events do not alter stats in a lasting way.~~
 * letters aren't implemented
-* floating point
+* ~~floating point~~
 * you can't lose
 * upgrades page isn't implemented
