@@ -7,3 +7,4 @@
 * ~~floating point~~
 * you can't lose
 * upgrades page isn't implemented
+* Make likelihood of events dependent on treachery and path length.
